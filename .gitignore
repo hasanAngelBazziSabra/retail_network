@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Data and model artifacts
+ml/datasets/raw/*
+ml/datasets/interim/*
+ml/datasets/processed/*
+ml/datasets/external/*
+ml/experiments/*
+!ml/datasets/raw/.gitkeep
+!ml/datasets/interim/.gitkeep
+!ml/datasets/processed/.gitkeep
+!ml/datasets/external/.gitkeep
+!ml/experiments/.gitkeep
